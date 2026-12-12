@@ -1,5 +1,201 @@
 [
   {
+    "app": "amnezia-vpn",
+    "name": "AmneziaVPN",
+    "platform": "android",
+    "channel": "github-releases",
+    "variant": "",
+    "identifier": "amnezia-vpn/amnezia-client",
+    "url": "https://github.com/amnezia-vpn/amnezia-client/releases",
+    "publisher_source": "https://amnezia.org/downloads",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://github.com/amnezia-vpn/amnezia-client/releases",
+    "observed_at_utc": "2026-12-12T11:41:43Z"
+  },
+  {
+    "app": "amnezia-vpn",
+    "name": "AmneziaVPN",
+    "platform": "android",
+    "channel": "google-play",
+    "variant": "",
+    "identifier": "org.amnezia.vpn",
+    "url": "https://play.google.com/store/apps/details?id=org.amnezia.vpn",
+    "publisher_source": "https://amnezia.org/downloads",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://play.google.com/store/apps/details?id=org.amnezia.vpn",
+    "observed_at_utc": "2026-12-12T11:41:44Z"
+  },
+  {
+    "app": "amnezia-vpn",
+    "name": "AmneziaVPN",
+    "platform": "ios",
+    "channel": "app-store",
+    "variant": "",
+    "identifier": "1600529900",
+    "url": "https://apps.apple.com/us/app/amneziavpn/id1600529900",
+    "publisher_source": "https://amnezia.org/downloads",
+    "storefront": "US",
+    "http_status": 200,
+    "resolved_url": "https://apps.apple.com/us/app/amneziavpn/id1600529900",
+    "observed_at_utc": "2026-12-12T11:41:42Z"
+  },
+  {
+    "app": "amnezia-vpn",
+    "name": "AmneziaVPN",
+    "platform": "linux",
+    "channel": "github-releases",
+    "variant": "",
+    "identifier": "amnezia-vpn/amnezia-client",
+    "url": "https://github.com/amnezia-vpn/amnezia-client/releases",
+    "publisher_source": "https://amnezia.org/downloads",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://github.com/amnezia-vpn/amnezia-client/releases",
+    "observed_at_utc": "2026-12-12T11:41:43Z"
+  },
+  {
+    "app": "amnezia-vpn",
+    "name": "AmneziaVPN",
+    "platform": "macos",
+    "channel": "github-releases",
+    "variant": "",
+    "identifier": "amnezia-vpn/amnezia-client",
+    "url": "https://github.com/amnezia-vpn/amnezia-client/releases",
+    "publisher_source": "https://amnezia.org/downloads",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://github.com/amnezia-vpn/amnezia-client/releases",
+    "observed_at_utc": "2026-12-12T11:41:43Z"
+  },
+  {
+    "app": "amnezia-vpn",
+    "name": "AmneziaVPN",
+    "platform": "windows",
+    "channel": "github-releases",
+    "variant": "",
+    "identifier": "amnezia-vpn/amnezia-client",
+    "url": "https://github.com/amnezia-vpn/amnezia-client/releases",
+    "publisher_source": "https://amnezia.org/downloads",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://github.com/amnezia-vpn/amnezia-client/releases",
+    "observed_at_utc": "2026-12-12T11:41:43Z"
+  },
+  {
+    "app": "amneziawg",
+    "name": "AmneziaWG",
+    "platform": "android",
+    "channel": "google-play",
+    "variant": "",
+    "identifier": "org.amnezia.awg",
+    "url": "https://play.google.com/store/apps/details?id=org.amnezia.awg",
+    "publisher_source": "https://docs.amnezia.org/documentation/alternative-clients/",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://play.google.com/store/apps/details?id=org.amnezia.awg",
+    "observed_at_utc": "2026-12-12T11:41:44Z"
+  },
+  {
+    "app": "amneziawg",
+    "name": "AmneziaWG",
+    "platform": "ios",
+    "channel": "app-store",
+    "variant": "",
+    "identifier": "6478942365",
+    "url": "https://apps.apple.com/app/amneziawg/id6478942365",
+    "publisher_source": "https://docs.amnezia.org/documentation/alternative-clients/",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://apps.apple.com/us/app/amneziawg/id6478942365",
+    "observed_at_utc": "2026-12-12T11:41:42Z"
+  },
+  {
+    "app": "amneziawg",
+    "name": "AmneziaWG",
+    "platform": "macos",
+    "channel": "app-store",
+    "variant": "",
+    "identifier": "6478942365",
+    "url": "https://apps.apple.com/app/amneziawg/id6478942365",
+    "publisher_source": "https://docs.amnezia.org/documentation/alternative-clients/",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://apps.apple.com/us/app/amneziawg/id6478942365",
+    "observed_at_utc": "2026-12-12T11:41:42Z"
+  },
+  {
+    "app": "amneziawg",
+    "name": "AmneziaWG",
+    "platform": "windows",
+    "channel": "github-releases",
+    "variant": "",
+    "identifier": "amnezia-vpn/amneziawg-windows-client",
+    "url": "https://github.com/amnezia-vpn/amneziawg-windows-client/releases",
+    "publisher_source": "https://docs.amnezia.org/documentation/alternative-clients/",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://github.com/amnezia-vpn/amneziawg-windows-client/releases",
+    "observed_at_utc": "2026-12-12T11:41:43Z"
+  },
+  {
+    "app": "flclash",
+    "name": "FlClash",
+    "platform": "android",
+    "channel": "github-releases",
+    "variant": "",
+    "identifier": "concord-net/FlClash",
+    "url": "https://github.com/concord-net/FlClash/releases",
+    "publisher_source": "https://github.com/concord-net/FlClash#readme",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://github.com/concord-net/FlClash/releases",
+    "observed_at_utc": "2026-12-12T11:41:43Z"
+  },
+  {
+    "app": "flclash",
+    "name": "FlClash",
+    "platform": "linux",
+    "channel": "github-releases",
+    "variant": "",
+    "identifier": "concord-net/FlClash",
+    "url": "https://github.com/concord-net/FlClash/releases",
+    "publisher_source": "https://github.com/concord-net/FlClash#readme",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://github.com/concord-net/FlClash/releases",
+    "observed_at_utc": "2026-12-12T11:41:43Z"
+  },
+  {
+    "app": "flclash",
+    "name": "FlClash",
+    "platform": "macos",
+    "channel": "github-releases",
+    "variant": "",
+    "identifier": "concord-net/FlClash",
+    "url": "https://github.com/concord-net/FlClash/releases",
+    "publisher_source": "https://github.com/concord-net/FlClash#readme",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://github.com/concord-net/FlClash/releases",
+    "observed_at_utc": "2026-12-12T11:41:43Z"
+  },
+  {
+    "app": "flclash",
+    "name": "FlClash",
+    "platform": "windows",
+    "channel": "github-releases",
+    "variant": "",
+    "identifier": "concord-net/FlClash",
+    "url": "https://github.com/concord-net/FlClash/releases",
+    "publisher_source": "https://github.com/concord-net/FlClash#readme",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://github.com/concord-net/FlClash/releases",
+    "observed_at_utc": "2026-12-12T11:41:43Z"
+  },
+  {
     "app": "happ",
     "name": "Happ",
     "platform": "android",
@@ -8,9 +204,10 @@
     "identifier": "Happ-proxy/happ-android",
     "url": "https://github.com/Happ-proxy/happ-android/releases",
     "publisher_source": "https://www.happ.su/main",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/Happ-proxy/happ-android/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "happ",
@@ -21,9 +218,10 @@
     "identifier": "com.happproxy",
     "url": "https://play.google.com/store/apps/details?id=com.happproxy",
     "publisher_source": "https://www.happ.su/main",
+    "storefront": "",
     "http_status": 404,
     "resolved_url": "https://play.google.com/store/apps/details?id=com.happproxy",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "happ",
@@ -34,9 +232,10 @@
     "identifier": "6799917773",
     "url": "https://apps.apple.com/ru/app/happ-lite/id6799917773",
     "publisher_source": "https://www.happ.su/main",
+    "storefront": "RU",
     "http_status": 404,
     "resolved_url": "https://apps.apple.com/ru/app/happ-lite/id6799917773",
-    "observed_at_utc": "2026-12-12T11:31:22Z"
+    "observed_at_utc": "2026-12-12T11:41:42Z"
   },
   {
     "app": "happ",
@@ -47,9 +246,10 @@
     "identifier": "6783623643",
     "url": "https://apps.apple.com/ru/app/happ-proxy-utility/id6783623643",
     "publisher_source": "https://www.happ.su/main",
+    "storefront": "RU",
     "http_status": 404,
     "resolved_url": "https://apps.apple.com/ru/app/happ-proxy-utility/id6783623643",
-    "observed_at_utc": "2026-12-12T11:31:22Z"
+    "observed_at_utc": "2026-12-12T11:41:42Z"
   },
   {
     "app": "happ",
@@ -60,9 +260,10 @@
     "identifier": "6504287215",
     "url": "https://apps.apple.com/us/app/happ-proxy-utility/id6504287215",
     "publisher_source": "https://www.happ.su/main",
+    "storefront": "US",
     "http_status": 200,
     "resolved_url": "https://apps.apple.com/us/app/happ-proxy-utility/id6504287215",
-    "observed_at_utc": "2026-12-12T11:31:22Z"
+    "observed_at_utc": "2026-12-12T11:41:42Z"
   },
   {
     "app": "happ",
@@ -73,9 +274,10 @@
     "identifier": "Happ-proxy/happ-desktop",
     "url": "https://github.com/Happ-proxy/happ-desktop/releases",
     "publisher_source": "https://www.happ.su/main",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/Happ-proxy/happ-desktop/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "happ",
@@ -86,9 +288,10 @@
     "identifier": "Happ-proxy/happ-desktop",
     "url": "https://github.com/Happ-proxy/happ-desktop/releases",
     "publisher_source": "https://www.happ.su/main",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/Happ-proxy/happ-desktop/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "happ",
@@ -99,9 +302,10 @@
     "identifier": "6748297274",
     "url": "https://apps.apple.com/us/app/happ-proxy-utility-for-tv/id6748297274",
     "publisher_source": "https://www.happ.su/main",
+    "storefront": "US",
     "http_status": 200,
     "resolved_url": "https://apps.apple.com/us/app/happ-proxy-utility-for-tv/id6748297274",
-    "observed_at_utc": "2026-12-12T11:31:22Z"
+    "observed_at_utc": "2026-12-12T11:41:42Z"
   },
   {
     "app": "happ",
@@ -112,9 +316,10 @@
     "identifier": "Happ-proxy/happ-desktop",
     "url": "https://github.com/Happ-proxy/happ-desktop/releases",
     "publisher_source": "https://www.happ.su/main",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/Happ-proxy/happ-desktop/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "hiddify",
@@ -125,9 +330,10 @@
     "identifier": "hiddify/hiddify-app",
     "url": "https://github.com/hiddify/hiddify-app/releases",
     "publisher_source": "https://github.com/hiddify/hiddify-app#readme",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/hiddify/hiddify-app/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "hiddify",
@@ -138,9 +344,10 @@
     "identifier": "app.hiddify.com",
     "url": "https://play.google.com/store/apps/details?id=app.hiddify.com",
     "publisher_source": "https://github.com/hiddify/hiddify-app#readme",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://play.google.com/store/apps/details?id=app.hiddify.com",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "hiddify",
@@ -151,9 +358,10 @@
     "identifier": "6596777532",
     "url": "https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532",
     "publisher_source": "https://github.com/hiddify/hiddify-app#readme",
+    "storefront": "US",
     "http_status": 200,
     "resolved_url": "https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532",
-    "observed_at_utc": "2026-12-12T11:31:22Z"
+    "observed_at_utc": "2026-12-12T11:41:42Z"
   },
   {
     "app": "hiddify",
@@ -164,9 +372,10 @@
     "identifier": "hiddify/hiddify-app",
     "url": "https://github.com/hiddify/hiddify-app/releases",
     "publisher_source": "https://github.com/hiddify/hiddify-app#readme",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/hiddify/hiddify-app/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "hiddify",
@@ -177,9 +386,10 @@
     "identifier": "hiddify/hiddify-app",
     "url": "https://github.com/hiddify/hiddify-app/releases",
     "publisher_source": "https://github.com/hiddify/hiddify-app#readme",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/hiddify/hiddify-app/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "hiddify",
@@ -190,9 +400,150 @@
     "identifier": "hiddify/hiddify-app",
     "url": "https://github.com/hiddify/hiddify-app/releases",
     "publisher_source": "https://github.com/hiddify/hiddify-app#readme",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/hiddify/hiddify-app/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
+  },
+  {
+    "app": "incy",
+    "name": "INCY",
+    "platform": "android",
+    "channel": "github-releases",
+    "variant": "",
+    "identifier": "INCY-DEV/incy-platforms",
+    "url": "https://github.com/INCY-DEV/incy-platforms/releases",
+    "publisher_source": "https://github.com/INCY-DEV/incy-platforms#readme",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://github.com/INCY-DEV/incy-platforms/releases",
+    "observed_at_utc": "2026-12-12T11:41:43Z"
+  },
+  {
+    "app": "incy",
+    "name": "INCY",
+    "platform": "android",
+    "channel": "google-play",
+    "variant": "",
+    "identifier": "llc.itdev.incy",
+    "url": "https://play.google.com/store/apps/details?id=llc.itdev.incy",
+    "publisher_source": "https://incy.cc/",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://play.google.com/store/apps/details?id=llc.itdev.incy",
+    "observed_at_utc": "2026-12-12T11:41:44Z"
+  },
+  {
+    "app": "incy",
+    "name": "INCY",
+    "platform": "android-tv",
+    "channel": "google-play",
+    "variant": "",
+    "identifier": "llc.itdev.incy",
+    "url": "https://play.google.com/store/apps/details?id=llc.itdev.incy",
+    "publisher_source": "https://incy.cc/",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://play.google.com/store/apps/details?id=llc.itdev.incy",
+    "observed_at_utc": "2026-12-12T11:41:44Z"
+  },
+  {
+    "app": "incy",
+    "name": "INCY",
+    "platform": "ios",
+    "channel": "app-store",
+    "variant": "",
+    "identifier": "6756943388",
+    "url": "https://apps.apple.com/ru/app/incy/id6756943388",
+    "publisher_source": "https://github.com/INCY-DEV/incy-platforms#readme",
+    "storefront": "RU",
+    "http_status": 404,
+    "resolved_url": "https://apps.apple.com/ru/app/incy/id6756943388",
+    "observed_at_utc": "2026-12-12T11:41:42Z"
+  },
+  {
+    "app": "incy",
+    "name": "INCY",
+    "platform": "ios",
+    "channel": "app-store",
+    "variant": "",
+    "identifier": "6756943388",
+    "url": "https://apps.apple.com/us/app/incy/id6756943388",
+    "publisher_source": "https://incy.cc/",
+    "storefront": "US",
+    "http_status": 200,
+    "resolved_url": "https://apps.apple.com/us/app/incy/id6756943388",
+    "observed_at_utc": "2026-12-12T11:41:42Z"
+  },
+  {
+    "app": "incy",
+    "name": "INCY",
+    "platform": "linux",
+    "channel": "github-releases",
+    "variant": "",
+    "identifier": "INCY-DEV/incy-platforms",
+    "url": "https://github.com/INCY-DEV/incy-platforms/releases",
+    "publisher_source": "https://github.com/INCY-DEV/incy-platforms#readme",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://github.com/INCY-DEV/incy-platforms/releases",
+    "observed_at_utc": "2026-12-12T11:41:43Z"
+  },
+  {
+    "app": "incy",
+    "name": "INCY",
+    "platform": "macos",
+    "channel": "app-store",
+    "variant": "",
+    "identifier": "6756943388",
+    "url": "https://apps.apple.com/us/app/incy/id6756943388",
+    "publisher_source": "https://incy.cc/",
+    "storefront": "US",
+    "http_status": 200,
+    "resolved_url": "https://apps.apple.com/us/app/incy/id6756943388",
+    "observed_at_utc": "2026-12-12T11:41:42Z"
+  },
+  {
+    "app": "incy",
+    "name": "INCY",
+    "platform": "macos",
+    "channel": "github-releases",
+    "variant": "",
+    "identifier": "INCY-DEV/incy-platforms",
+    "url": "https://github.com/INCY-DEV/incy-platforms/releases",
+    "publisher_source": "https://github.com/INCY-DEV/incy-platforms#readme",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://github.com/INCY-DEV/incy-platforms/releases",
+    "observed_at_utc": "2026-12-12T11:41:43Z"
+  },
+  {
+    "app": "incy",
+    "name": "INCY",
+    "platform": "tvos",
+    "channel": "app-store",
+    "variant": "",
+    "identifier": "6756943388",
+    "url": "https://apps.apple.com/us/app/incy/id6756943388",
+    "publisher_source": "https://incy.cc/",
+    "storefront": "US",
+    "http_status": 200,
+    "resolved_url": "https://apps.apple.com/us/app/incy/id6756943388",
+    "observed_at_utc": "2026-12-12T11:41:42Z"
+  },
+  {
+    "app": "incy",
+    "name": "INCY",
+    "platform": "windows",
+    "channel": "github-releases",
+    "variant": "",
+    "identifier": "INCY-DEV/incy-platforms",
+    "url": "https://github.com/INCY-DEV/incy-platforms/releases",
+    "publisher_source": "https://github.com/INCY-DEV/incy-platforms#readme",
+    "storefront": "",
+    "http_status": 200,
+    "resolved_url": "https://github.com/INCY-DEV/incy-platforms/releases",
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "karing",
@@ -203,9 +554,10 @@
     "identifier": "KaringX/karing",
     "url": "https://github.com/KaringX/karing/releases",
     "publisher_source": "https://karing.app/en/download",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/KaringX/karing/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "karing",
@@ -216,9 +568,10 @@
     "identifier": "6472431552",
     "url": "https://apps.apple.com/us/app/karing/id6472431552",
     "publisher_source": "https://karing.app/en/download",
+    "storefront": "US",
     "http_status": 200,
     "resolved_url": "https://apps.apple.com/us/app/karing/id6472431552",
-    "observed_at_utc": "2026-12-12T11:31:22Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "karing",
@@ -229,9 +582,10 @@
     "identifier": "",
     "url": "https://karing.app/en/download",
     "publisher_source": "https://karing.app/en/download",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://karing.app/en/download",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "karing",
@@ -242,9 +596,10 @@
     "identifier": "",
     "url": "https://karing.app/en/download",
     "publisher_source": "https://karing.app/en/download",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://karing.app/en/download",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "karing",
@@ -255,9 +610,10 @@
     "identifier": "6472431552",
     "url": "https://apps.apple.com/us/app/karing/id6472431552",
     "publisher_source": "https://karing.app/en/download",
+    "storefront": "US",
     "http_status": 200,
     "resolved_url": "https://apps.apple.com/us/app/karing/id6472431552",
-    "observed_at_utc": "2026-12-12T11:31:22Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "karing",
@@ -268,9 +624,10 @@
     "identifier": "KaringX/karing",
     "url": "https://github.com/KaringX/karing/releases",
     "publisher_source": "https://karing.app/en/download",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/KaringX/karing/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "openvpn-connect",
@@ -281,9 +638,10 @@
     "identifier": "net.openvpn.openvpn",
     "url": "https://play.google.com/store/apps/details?id=net.openvpn.openvpn",
     "publisher_source": "https://openvpn.net/client/",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://play.google.com/store/apps/details?id=net.openvpn.openvpn",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "openvpn-connect",
@@ -294,9 +652,10 @@
     "identifier": "590379981",
     "url": "https://apps.apple.com/us/app/openvpn-connect/id590379981",
     "publisher_source": "https://openvpn.net/client/",
+    "storefront": "US",
     "http_status": 200,
     "resolved_url": "https://apps.apple.com/us/app/openvpn-connect/id590379981",
-    "observed_at_utc": "2026-12-12T11:31:22Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "openvpn-connect",
@@ -307,9 +666,10 @@
     "identifier": "",
     "url": "https://openvpn.net/client/",
     "publisher_source": "https://openvpn.net/client/",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://openvpn.net/client/",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "openvpn-connect",
@@ -320,9 +680,10 @@
     "identifier": "",
     "url": "https://openvpn.net/client/",
     "publisher_source": "https://openvpn.net/client/",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://openvpn.net/client/",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "openvpn-connect",
@@ -333,9 +694,10 @@
     "identifier": "",
     "url": "https://openvpn.net/client/",
     "publisher_source": "https://openvpn.net/client/",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://openvpn.net/client/",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "tunnelblick",
@@ -346,9 +708,10 @@
     "identifier": "",
     "url": "https://tunnelblick.net/downloads.html",
     "publisher_source": "https://tunnelblick.net/downloads.html",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://tunnelblick.net/downloads.html",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "v2rayn",
@@ -359,9 +722,10 @@
     "identifier": "2dust/v2rayN",
     "url": "https://github.com/2dust/v2rayN/releases",
     "publisher_source": "https://github.com/2dust/v2rayN#readme",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/2dust/v2rayN/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "v2rayn",
@@ -372,9 +736,10 @@
     "identifier": "2dust/v2rayN",
     "url": "https://github.com/2dust/v2rayN/releases",
     "publisher_source": "https://github.com/2dust/v2rayN#readme",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/2dust/v2rayN/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "v2rayn",
@@ -385,9 +750,10 @@
     "identifier": "2dust/v2rayN",
     "url": "https://github.com/2dust/v2rayN/releases",
     "publisher_source": "https://github.com/2dust/v2rayN#readme",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/2dust/v2rayN/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "v2rayng",
@@ -398,9 +764,10 @@
     "identifier": "2dust/v2rayNG",
     "url": "https://github.com/2dust/v2rayNG/releases",
     "publisher_source": "https://github.com/2dust/v2rayNG#readme",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://github.com/2dust/v2rayNG/releases",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "wireguard",
@@ -411,9 +778,10 @@
     "identifier": "com.wireguard.android",
     "url": "https://play.google.com/store/apps/details?id=com.wireguard.android",
     "publisher_source": "https://www.wireguard.com/install/",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://play.google.com/store/apps/details?id=com.wireguard.android",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "wireguard",
@@ -424,9 +792,10 @@
     "identifier": "",
     "url": "https://www.wireguard.com/install/",
     "publisher_source": "https://www.wireguard.com/install/",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://www.wireguard.com/install/",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "wireguard",
@@ -437,9 +806,10 @@
     "identifier": "1441195209",
     "url": "https://apps.apple.com/us/app/wireguard/id1441195209",
     "publisher_source": "https://www.wireguard.com/install/",
+    "storefront": "US",
     "http_status": 200,
     "resolved_url": "https://apps.apple.com/us/app/wireguard/id1441195209",
-    "observed_at_utc": "2026-12-12T11:31:22Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "wireguard",
@@ -450,9 +820,10 @@
     "identifier": "",
     "url": "https://www.wireguard.com/install/",
     "publisher_source": "https://www.wireguard.com/install/",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://www.wireguard.com/install/",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   },
   {
     "app": "wireguard",
@@ -463,9 +834,10 @@
     "identifier": "1451685025",
     "url": "https://apps.apple.com/us/app/wireguard/id1451685025",
     "publisher_source": "https://www.wireguard.com/install/",
+    "storefront": "US",
     "http_status": 200,
     "resolved_url": "https://apps.apple.com/us/app/wireguard/id1451685025?mt=12",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:43Z"
   },
   {
     "app": "wireguard",
@@ -476,8 +848,9 @@
     "identifier": "",
     "url": "https://www.wireguard.com/install/",
     "publisher_source": "https://www.wireguard.com/install/",
+    "storefront": "",
     "http_status": 200,
     "resolved_url": "https://www.wireguard.com/install/",
-    "observed_at_utc": "2026-12-12T11:31:23Z"
+    "observed_at_utc": "2026-12-12T11:41:44Z"
   }
 ]
