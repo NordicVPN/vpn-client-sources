@@ -41,4 +41,4 @@ AmneziaVPN и AmneziaWG — отдельные приложения издате
 
 [Откройте исправление](https://github.com/NordicVPN/vpn-client-sources/issues/new?template=source-correction.yml) и приложите новую ссылку издателя, платформу и дату наблюдения.
 
-Реестр ведёт [Nordic VPN](https://nordic-devs.com/). Данные и тексты доступны по [CC BY 4.0](LICENSE.md).
+Реестр ведёт [Nordic VPN](https://nordic-vpn.com/). Данные и тексты доступны по [CC BY 4.0](LICENSE.md).
